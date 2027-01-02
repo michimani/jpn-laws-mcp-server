@@ -1,5 +1,37 @@
 # Changelog
 
+## [1.1.4](https://github.com/michimani/jpn-laws-mcp-server/compare/v1.1.3...v1.1.4) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @modelcontextprotocol/sdk to v1.32.3 ([5fecb2a](https://github.com/michimani/jpn-laws-mcp-server/commit/5fecb2a32402380182070976ca6fb24562843165))
+* **deps:** update dependency @modelcontextprotocol/sdk to v1.32.3 ([bfc1b81](https://github.com/michimani/jpn-laws-mcp-server/commit/bfc1b81761a482f76f4fb8e98c9f901c6325055d))
+
+
+### Miscellaneous Chores
+
+* **deps:** update dependency @biomejs/biome to v2.6.12 ([581dbdc](https://github.com/michimani/jpn-laws-mcp-server/commit/581dbdcbb5e0899b0f3657306ef60c7893385911))
+* **deps:** update dependency @biomejs/biome to v2.6.12 ([676002f](https://github.com/michimani/jpn-laws-mcp-server/commit/676002f5fa07a2595de2dcc0699215d11aefe9d0))
+* **deps:** update dependency @modelcontextprotocol/inspector to v2.15.0 ([0e07d99](https://github.com/michimani/jpn-laws-mcp-server/commit/0e07d99d0168a14bca9e8353e4acbc3fdd20a295))
+* **deps:** update dependency @modelcontextprotocol/inspector to v2.15.0 ([f48ad8a](https://github.com/michimani/jpn-laws-mcp-server/commit/f48ad8a9b4ed9d0ddab53c8e2cd95d0c832e8eff))
+* **deps:** update dependency @modelcontextprotocol/inspector to v2.16.0 ([050169f](https://github.com/michimani/jpn-laws-mcp-server/commit/050169fc0c5c75aabdcde080938942045a1b681c))
+* **deps:** update dependency @modelcontextprotocol/inspector to v2.16.0 ([1edc42f](https://github.com/michimani/jpn-laws-mcp-server/commit/1edc42f0d7706c43f118c83521434927d0e3c203))
+* **deps:** update dependency @modelcontextprotocol/inspector to v2.20.0 ([2c5ad2e](https://github.com/michimani/jpn-laws-mcp-server/commit/2c5ad2e2288dda8beb342cbadc6f6ee6b16c1781))
+* **deps:** update dependency @modelcontextprotocol/inspector to v2.20.0 ([5cbd44a](https://github.com/michimani/jpn-laws-mcp-server/commit/5cbd44aa9b2be1af1f1318eaa772ad57c50532fa))
+* **deps:** update dependency @modelcontextprotocol/inspector to v2.21.0 ([fc29e3e](https://github.com/michimani/jpn-laws-mcp-server/commit/fc29e3ea931ccf40aa704bb25e5eecc396e7c5cc))
+* **deps:** update dependency @modelcontextprotocol/inspector to v2.21.0 ([7a19929](https://github.com/michimani/jpn-laws-mcp-server/commit/7a19929733a12dc839e1cc5402fc59f822e07865))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([15cf21a](https://github.com/michimani/jpn-laws-mcp-server/commit/15cf21a5fd13a95209d30621881d35397ffc5b76))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([23b9b1b](https://github.com/michimani/jpn-laws-mcp-server/commit/23b9b1ba7917843d93399f23d53cfcc81b4e7590))
+* **deps:** update jdx/mise-action action to v5.2.8 ([81a1ceb](https://github.com/michimani/jpn-laws-mcp-server/commit/81a1ceb3343a6e4896d6cbf3cad8b7a0896b812c))
+* **deps:** update jdx/mise-action action to v5.2.8 ([b0b6537](https://github.com/michimani/jpn-laws-mcp-server/commit/b0b6537941c355906a5d7b755a81b45d6a3b8f63))
+* **deps:** update jdx/mise-action action to v5.3.0 ([a5a0c5b](https://github.com/michimani/jpn-laws-mcp-server/commit/a5a0c5b50f05fb14cc821e14a6eb899a29fbca43))
+* **deps:** update jdx/mise-action action to v5.3.0 ([261455f](https://github.com/michimani/jpn-laws-mcp-server/commit/261455f85b67183c2e7d4996e05b4262e6bf3bd3))
+* **deps:** update jdx/mise-action action to v5.6.2 ([2711ab7](https://github.com/michimani/jpn-laws-mcp-server/commit/2711ab7cb95d975a4875bc86e14afb1e6641b922))
+* **deps:** update jdx/mise-action action to v5.6.2 ([77f1d9a](https://github.com/michimani/jpn-laws-mcp-server/commit/77f1d9abff63d657d3f9e7309b8bcd5480b1ec68))
+* **deps:** update jdx/mise-action action to v5.7.0 ([a867674](https://github.com/michimani/jpn-laws-mcp-server/commit/a8676740c05d754d2daf6b55d1dcb11863ea3485))
+* **deps:** update jdx/mise-action action to v5.7.0 ([ca6fc7f](https://github.com/michimani/jpn-laws-mcp-server/commit/ca6fc7f9f4161112564b4beb529f8bd5db30833c))
+
 ## [1.1.3](https://github.com/michimani/jpn-laws-mcp-server/compare/v1.1.2...v1.1.3) (2026-11-12)
 
 
