@@ -4,7 +4,6 @@
 
 - [mise](https://mise.jdx.dev/)
 
-
 ## Setup
 
 ```bash

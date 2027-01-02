@@ -5,27 +5,34 @@
 **MUST** run the following checks every time you modify code:
 
 ### 1. Lint Check
+
 ```bash
 bun run lint
 ```
+
 - Biome syntax check and format validation
 - If auto-fixable issues exist, run `bun run fmt` to fix them
 
 ### 2. Type Check
+
 ```bash
 bun run typecheck
 ```
+
 - TypeScript type error checking
 - Fix all errors before committing
 
 ### 3. Build Check
+
 ```bash
 bun run build
 ```
+
 - Verify project builds successfully
 - Ensure executable is generated correctly
 
 ### 4. MCP Server Tools List Test
+
 ```bash
 # Test that MCP server tools are properly registered
 echo '{"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {}}' | node dist/index.js
@@ -38,7 +45,9 @@ echo '{"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": {}}' | node 
 3. Confirm all checks pass before committing
 
 ## Note: macOS Build Issue
+
 The current build.ts script has issues, so build manually:
+
 ```bash
 rm -rf dist && bun build ./src/index.ts --outdir ./dist --target bun
 ```

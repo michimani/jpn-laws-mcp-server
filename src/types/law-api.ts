@@ -162,16 +162,7 @@ export type Mission = "New" | "Partial";
 export type RepealStatus = "Repeal" | "Expire" | "LossOfEffectiveness";
 
 export type AmendmentType =
-  | "1"
-  | "2"
-  | "3"
-  | "4"
-  | "5"
-  | "6"
-  | "7"
-  | "8"
-  | "9"
-  | "10";
+  "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" | "10";
 
 export type CurrentRevisionStatus = "Latest" | "NotLatest";
 
